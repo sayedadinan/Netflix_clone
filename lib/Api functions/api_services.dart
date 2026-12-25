@@ -21,11 +21,11 @@ class Apiservices {
         final results = json['results'] as List<dynamic>;
         return results;
       } else {
-        print('status code: ${response.statusCode}');
+        log('status code: ${response.statusCode}');
       }
     } catch (e) {
       log('failed when trying to fetch data');
-      print(e);
+      log('error $e');
     }
     return [];
   }
